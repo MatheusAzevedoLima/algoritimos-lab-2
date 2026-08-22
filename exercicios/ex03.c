@@ -7,7 +7,7 @@ void exibeSituacaoAcademica( float media, float porcentagem){
 
     }
 
-    else if (media < 75){
+    else if (media < 6){
             printf("REPROVADO");
 
     }
@@ -22,7 +22,7 @@ void exibeSituacaoAcademica( float media, float porcentagem){
 
 int main(){
     float media, porcentagem;
-    print("Digite sua media: ");
+    printf("Digite sua media: ");
     scanf("%f", &media);
 
     printf("\nDigite a frequencia: ");
