@@ -1,1 +1,1 @@
-# algoritimos-lab-2
+# Exercícios em C
