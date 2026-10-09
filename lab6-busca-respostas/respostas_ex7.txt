@@ -1,0 +1,24 @@
+Lab. 6 - Exercicio 7
+
+a) Qual foi o menor valor do contador para a busca linear? Em que situacao ocorreu?
+   Contador = 1. Ocorreu quando o elemento buscado estava na primeira posicao do vetor (indice 0).
+
+b) Qual foi o maior valor do contador para a busca linear? Em que situacao ocorreu?
+   Contador = 10. Ocorreu quando o elemento estava na ultima posicao (indice 9) ou quando o
+   elemento nao estava no vetor (retorno -1), pois o laco percorre o vetor inteiro.
+
+c) Qual foi o menor valor do contador para a busca binaria? Em que situacao ocorreu?
+   Contador = 1. Ocorreu quando o elemento buscado estava exatamente no meio do vetor
+   (indice 4 = (0 + 9) / 2), sendo encontrado na primeira comparacao.
+
+d) Qual foi o maior valor do contador para a busca binaria? Em que situacao ocorreu?
+   Contador = 4. Ocorreu quando o elemento estava nas posicoes 3, 6 ou 9, ou quando o
+   elemento nao estava no vetor (ex.: valor maior que todos). 4 = log2(10) arredondado para baixo + 1.
+
+e) Se o vetor tivesse 256 numeros, qual seria o pior caso ao utilizar a busca linear?
+   256 execucoes do laco (elemento na ultima posicao ou inexistente). A busca linear e O(n).
+
+f) Se o vetor tivesse 256 numeros, qual seria o pior caso ao utilizar a busca binaria?
+   9 execucoes do laco. A cada volta o intervalo cai pela metade:
+   256 -> 128 -> 64 -> 32 -> 16 -> 8 -> 4 -> 2 -> 1, ou seja log2(256) + 1 = 8 + 1 = 9.
+   A busca binaria e O(log n).
