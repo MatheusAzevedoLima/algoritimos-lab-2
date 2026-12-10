@@ -74,3 +74,24 @@ Camera slowly glides over the miniature clinic model; one by one each room light
 ## Se o Gemini ainda gerar gente
 - Gere a partir da imagem do personagem com o pedido curto: "Edit this image: change only the background to [cenário]. Keep the character exactly the same flat 2D cartoon. No other people."
 - Ou peça só o cenário vazio ("empty room, no characters") e eu coloco o personagem e o mascote por cima na edição.
+
+---
+
+## Cenários 3D vazios (v7) — Gemini / Nano Banana, 9:16
+
+Regra para todos: nada humanoide (sem pessoas, personagens, mascotes, bonecos, robôs, manequins, silhuetas, estátuas, fotos ou desenhos de gente), sem animais, sem texto e sem logos. O boneco e os animais são colocados depois, na edição.
+
+### 1. Escritório bagunçado (cenas 1–2)
+Stylized 3D render of a DESERTED small veterinary office, Pixar-like cartoon style, warm cinematic lighting, shallow depth of field, eye-level camera, vertical 9:16. A wooden desk covered with messy piles of paper and folders, an old computer monitor, a red telephone, a metal filing cabinet, a wall clock, a corkboard with blank sticky notes, a pendant lamp, beige walls, wooden floor, open empty floor area in the center. ABSOLUTELY NO humanoid figures of any kind: no people, no characters, no mascots, no figurines, no robots, no mannequins, no silhouettes, no statues, no faces, no hands, no human photos or drawings on the walls. No animals. No text, no letters, no logos. Uninhabited room.
+
+### 2. Fachada da clínica (transição da cena 3)
+Stylized 3D render of the exterior of a small modern veterinary clinic on a DESERTED sunny city street, Pixar-like cartoon style, warm cinematic lighting, shallow depth of field, eye-level camera, vertical 9:16. Green facade, large glass windows, a blank green sign panel above the door, potted plants, sidewalk and crosswalk, empty sidewalk in the foreground. ABSOLUTELY NO humanoid figures of any kind: no people, no pedestrians, no characters, no mascots, no figurines, no robots, no mannequins, no silhouettes, no statues, no faces, no people visible through the windows, no human posters. No animals. No text, no letters, no logos. No cars with drivers. Uninhabited street.
+
+### 3. Recepção Vestris organizada (cenas 3 e 5)
+Stylized 3D render of a DESERTED modern organized veterinary clinic reception, Pixar-like cartoon style, warm cinematic lighting, shallow depth of field, eye-level camera, vertical 9:16. Dark green walls with wooden slat panels, a large blank green panel on the back wall, a curved wooden reception counter with a monitor, plants, framed leaf illustrations, warm ceiling lights, light wooden floor, open empty floor area in the center. ABSOLUTELY NO humanoid figures of any kind: no people, no receptionist, no characters, no mascots, no figurines, no robots, no mannequins, no silhouettes, no statues, no faces, no hands, no human photos or drawings. No animals, no animal statues. No text, no letters, no logos. Uninhabited room.
+
+### 4. Consultório (cena 4 — telas da plataforma)
+Stylized 3D render of a DESERTED modern veterinary consultation room, Pixar-like cartoon style, warm cinematic lighting, shallow depth of field, eye-level camera, vertical 9:16. Green and white tones, a stainless steel exam table, a desk with a large blank computer monitor facing the camera, shelves with plain medicine boxes, open empty floor area in the center. ABSOLUTELY NO humanoid figures of any kind: no people, no doctor, no characters, no mascots, no figurines, no robots, no mannequins, no silhouettes, no anatomy models, no skeletons, no faces, no hands. No animals. No text, no letters, no logos. Blank screen. Uninhabited room.
+
+### 5. Close no balcão (CTA final)
+Stylized 3D render, close-up of a tidy empty wooden reception counter in a DESERTED green veterinary clinic, Pixar-like cartoon style, blurred background with plants and warm bokeh lights, vertical 9:16, empty counter surface. ABSOLUTELY NO humanoid figures of any kind: no people, no characters, no mascots, no figurines, no robots, no mannequins, no silhouettes, no statues, no faces, no hands. No animals. No text, no letters, no logos. Uninhabited scene.
